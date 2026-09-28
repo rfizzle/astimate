@@ -2,12 +2,12 @@
 #
 # The gate thresholds are calibrated (SPEC.md sections 8.2 and 11.1): fitted
 # by calibration/fit from the reference corpus in calibration/corpus.md, with
-# the evidence in calibration/reports/thresholds-2026-09-27.md. The rebuild
+# the evidence in calibration/reports/thresholds-2026-09-28.md. The rebuild
 # parameters are uncalibrated placeholders (SPEC.md section 7) until the
 # rebuild experiments in SPEC.md section 11.2 have run.
 
 # Identifies the defaults this file was generated from.
-config_version: thresholds-2026-09-27
+config_version: thresholds-2026-09-28
 
 # Bytes of source per estimated token; tokens_est = bytes / chars_per_token.
 chars_per_token: 3.2
@@ -103,7 +103,7 @@ thresholds:
   # skipped, when there is no function-level baseline to diff against.
   - metric: changed_func_cognitive_max
     kind: density
-    max: 30
+    max: 50
   # The rebuild bar: past this a rebuild no longer fits one agent pass; split.
   - metric: tokens_est
     kind: capacity
