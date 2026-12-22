@@ -10,6 +10,13 @@ history.
 
 ## [Unreleased]
 
+## [0.10.1] - 2026-12-22
+
+### Changed
+
+- Maintenance release: the binaries behave as in 0.10.0, with no output or
+  schema change.
+
 ## [0.10.0] - 2026-11-15
 
 ### Changed
@@ -1046,7 +1053,8 @@ under the MIT license.
   placeholders are kept as `configs/uncalibrated.yaml`. The rebuild
   parameters are unchanged and still uncalibrated.
 
-[Unreleased]: https://github.com/rfizzle/astimate/compare/v0.10.0...HEAD
+[Unreleased]: https://github.com/rfizzle/astimate/compare/v0.10.1...HEAD
+[0.10.1]: https://github.com/rfizzle/astimate/releases/tag/v0.10.1
 [0.10.0]: https://github.com/rfizzle/astimate/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/rfizzle/astimate/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/rfizzle/astimate/compare/v0.7.2...v0.8.0
