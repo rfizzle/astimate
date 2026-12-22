@@ -35,7 +35,9 @@ func (s *session) explainMetric(_ context.Context, _ *mcp.CallToolRequest, in ex
 		s.opts.logger().Warn("tool call failed", "tool", explanation.ToolName, "metric", in.Metric)
 		return &mcp.CallToolResult{
 			Content: []mcp.Content{&mcp.TextContent{Text: msg}},
-			IsError: true,
+			// The SDK leaves the output value out of an error result.
+			StructuredContent: checkError{Error: msg},
+			IsError:           true,
 		}, checkError{Error: msg}, nil
 	}
 	return &mcp.CallToolResult{Content: []mcp.Content{&mcp.TextContent{Text: r.Text()}}}, r, nil
