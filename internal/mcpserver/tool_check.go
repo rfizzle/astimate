@@ -118,7 +118,9 @@ func (s *session) failure(tool, msg string, err error, attrs ...any) (*mcp.CallT
 	s.opts.logger().Warn("tool call failed", append([]any{"tool", tool, "err", err}, attrs...)...)
 	return &mcp.CallToolResult{
 		Content: []mcp.Content{&mcp.TextContent{Text: msg}},
-		IsError: true,
+		// The SDK leaves the output value out of an error result.
+		StructuredContent: checkError{Error: msg},
+		IsError:           true,
 	}, checkError{Error: msg}, nil
 }
 
